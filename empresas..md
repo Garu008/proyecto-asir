@@ -122,7 +122,7 @@ Elige una empresa: TecnoTienda, RedesMancha o Aplicaciones Centro. Usa solo la d
 Escribe todas sus áreas. Añade las filas que necesites y no inventes departamentos que no aparecen en el caso. Si hiciste el organigrama opcional, puedes aprovecharlo.
 
 | Área o departamento | Personal responsable (quién y cuántas personas) | Funciones principales |
-|---|---|
+|---|---|---|
 | Ventas a clientes | Dependientes (2 personas) | Vender y recoger los dispositivos a reparar  |
 | Reparación y mantenimiento | Técnico (1 persona) | Reparar y hacer mantenimiento a los dispositivos |
 | Administrar web | Administrativa (1 persona) | Gestionar pedidos de la web, facturas y pagos |
