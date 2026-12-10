@@ -109,3 +109,59 @@ Director(1): dirige la empresa
   - Administrativo (1): lleva facturas y pagos
 …
 ```
+---
+
+# Primera evaluación · Partes D y E
+
+## Parte D · Organización de una empresa
+
+Elige una empresa: TecnoTienda, RedesMancha o Aplicaciones Centro. Usa solo la descripción de «Los casos», al principio de este archivo.
+
+**Empresa elegida:** Tecnotienda
+
+Escribe todas sus áreas. Añade las filas que necesites y no inventes departamentos que no aparecen en el caso. Si hiciste el organigrama opcional, puedes aprovecharlo.
+
+| Área o departamento | Personal responsable (quién y cuántas personas) | Funciones principales |
+|---|---|
+| Ventas a clientes | Dependientes (2 personas) | Vender y recoger los dispositivos a reparar  |
+| Reparación y mantenimiento | Técnico (1 persona) | Reparar y hacer mantenimiento a los dispositivos |
+| Administrar web | Administrativa (1 persona) | Gestionar pedidos de la web, facturas y pagos |
+| Dirección de la empresa | Propietaria (1 persona) | Dirigir la empresa y sus trabajadores|
+
+**D1. ¿Quién dirige o coordina el trabajo de la empresa?**
+
+Respuesta: **La propietaria.**
+
+**D2. Pon un ejemplo de cómo colaboran dos áreas para atender a un cliente. Di qué hace cada una.**
+
+Respuesta: **el área de ventas a clientes recoge el producto y el área de reparación se encarga de repararlos.**
+
+## Parte E · Necesidades más demandadas
+
+Cinco empresas de la zona dicen qué necesitan. Los datos son ficticios.
+
+| Empresa | Necesidades informáticas |
+|---|---|
+| Comercio | Red wifi y copias de seguridad |
+| Clínica | Seguridad informática y copias de seguridad |
+| Academia | Red wifi y mantenimiento |
+| Asesoría | Acceso remoto y copias de seguridad |
+| Taller | Red wifi y mantenimiento |
+
+**E1. ¿En cuántas empresas aparece cada necesidad?**
+
+| Necesidad informática | Número de empresas |
+|---|---|
+| Red wifi | 3 empresas |
+| Copias de seguridad | 3 empresas |
+| Seguridad informática | 1 empresa |
+| Mantenimiento | 2 empresas |
+| Acceso remoto | 1 empresa |
+
+**E2. ¿Cuáles son las dos necesidades más demandadas en este grupo de empresas?**
+
+Respuesta: **la red wifi y las copias de seguridad.**
+
+**E3. Justifica tu respuesta con los números de E1.**
+
+Respuesta: **la red wifi es una de las necesidades de 3 empresas al igual que las copias de seguridad que le sucede lo mismo que a la red wifi.**
